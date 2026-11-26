@@ -1,0 +1,9 @@
+{
+  "appId": "com.yanlisdefterim.app",
+  "appName": "Yanlış Defterim",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https",
+    "hostname": "localhost"
+  }
+}
